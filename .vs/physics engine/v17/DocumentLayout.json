@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|c:\\users\\lenovo\\desktop\\physics engine\\physics engine\\physics engine\\controlmotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|solutionrelative:physics engine\\controlmotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|c:\\users\\lenovo\\desktop\\physics engine\\physics engine\\physics engine\\body.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|solutionrelative:physics engine\\body.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|c:\\users\\lenovo\\desktop\\physics engine\\physics engine\\physics engine\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|solutionrelative:physics engine\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|c:\\users\\lenovo\\desktop\\physics engine\\physics engine\\physics engine\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|solutionrelative:physics engine\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|c:\\users\\lenovo\\desktop\\physics engine\\physics engine\\physics engine\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DD4EDE49-C03A-4AEC-B3E5-4E9BBEDDBA8E}|physics engine\\physics engine.csproj|solutionrelative:physics engine\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "physics engine\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\MainWindow.xaml.cs",
+              "RelativeToolTip": "physics engine\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:50:47.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Body.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\Body.cs",
+              "RelativeDocumentMoniker": "physics engine\\Body.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\Body.cs",
+              "RelativeToolTip": "physics engine\\Body.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAIwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:51:47.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControlMotion.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\ControlMotion.cs",
+              "RelativeDocumentMoniker": "physics engine\\ControlMotion.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\ControlMotion.cs",
+              "RelativeToolTip": "physics engine\\ControlMotion.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAQwAUBAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:28:46.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "physics engine\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\MainWindow.xaml",
+              "RelativeToolTip": "physics engine\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-20T14:50:48.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\Circle.cs",
+              "RelativeDocumentMoniker": "physics engine\\Circle.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\Circle.cs",
+              "RelativeToolTip": "physics engine\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:29:02.578Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

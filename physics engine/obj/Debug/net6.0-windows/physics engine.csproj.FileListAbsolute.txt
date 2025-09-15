@@ -1,0 +1,46 @@
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.exe
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.deps.json
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.runtimeconfig.json
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.dll
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.pdb
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine_MarkupCompile.cache
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine_MarkupCompile.lref
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.g.resources
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.AssemblyInfoInputs.cache
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.AssemblyInfo.cs
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.csproj.CoreCompileInputs.cache
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.dll
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\refint\physics engine.dll
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.pdb
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.genruntimeconfig.cache
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\ref\physics engine.dll
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\Nito.Collections.Deque.dll
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.csproj.AssemblyReference.cache
+C:\Users\intern.Net\train\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics .F9560B3C.Up2Date
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.exe
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.deps.json
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.runtimeconfig.json
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.dll
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\physics engine.pdb
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\bin\Debug\net6.0-windows\Nito.Collections.Deque.dll
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine_MarkupCompile.cache
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine_MarkupCompile.lref
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.g.resources
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics .F9560B3C.Up2Date
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.dll
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\refint\physics engine.dll
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.pdb
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\physics engine.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\physics engine\physics engine\physics engine\obj\Debug\net6.0-windows\ref\physics engine.dll

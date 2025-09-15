@@ -1,0 +1,28 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Nito.Collections.Deque/1.2.1": {
+        "runtime": {
+          "lib/netstandard2.0/Nito.Collections.Deque.dll": {
+            "assemblyVersion": "1.2.1.0",
+            "fileVersion": "1.2.1.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Nito.Collections.Deque/1.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-P60Vz4oDByus/scUCwPiuWqnd9IEdsBqb9383PBPW1G2SUw3+/h04VSRKZvH4C70/DqKDSM4wgz5gw95sfkDyg==",
+      "path": "nito.collections.deque/1.2.1",
+      "hashPath": "nito.collections.deque.1.2.1.nupkg.sha512"
+    }
+  }
+}

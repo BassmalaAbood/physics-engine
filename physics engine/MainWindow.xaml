@@ -1,0 +1,28 @@
+﻿<Window x:Class="physics_engine.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:physics_engine"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Canvas
+            Name="MainCanvas"
+                Background="Black"
+                Loaded="MainCanvas_Loaded"   
+                SizeChanged="SizeChanged"
+            >
+        </Canvas>
+        <Button
+            Content="Add ball"
+            Width="70"
+            Height="30"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Top"
+            Margin="10"
+            Click="Button_Click" />
+
+    </Grid>
+
+</Window>

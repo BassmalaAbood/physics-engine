@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "8zF72dDbBXI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LENOVO\\Desktop\\physics engine\\physics engine\\physics engine\\physics engine.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LENOVO\\.nuget\\packages\\nito.collections.deque\\1.2.1\\nito.collections.deque.1.2.1.nupkg.sha512"
+  ],
+  "logs": []
+}
